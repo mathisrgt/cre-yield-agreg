@@ -1,0 +1,22 @@
+# Environment & secrets
+*.env
+secrets.yaml
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.js
+*.wasm
+dist/
+
+# Bun
+bun.lock
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
